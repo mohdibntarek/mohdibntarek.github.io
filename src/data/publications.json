@@ -958,6 +958,28 @@
       "title": "Preprints",
       "items": [
         {
+          "title": "A Bayesian-Geometric Reading of Classical Model-Based Optimal Design",
+          "venue": "arXiv",
+          "date": "Nov 3, 2026",
+          "tags": [
+            "preprint",
+            "optimal design",
+            "Bayesian",
+            "statistics",
+            "Fisher information"
+          ],
+          "links": [
+            {
+              "label": "arxiv",
+              "url": "https://arxiv.org/abs/2611.04450"
+            },
+            {
+              "label": "preprint",
+              "url": "/pdfs/bayesian-geometric-optimal-design-2026.pdf"
+            }
+          ]
+        },
+        {
           "title": "Fitting Large Nonlinear Mixed Effects Models Using Variational Expectation Maximization",
           "venue": "arXiv",
           "date": "Apr 28, 2026",
