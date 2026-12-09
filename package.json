@@ -5,9 +5,9 @@
     "@fortawesome/fontawesome-svg-core": "^7.3.1",
     "@fortawesome/free-brands-svg-icons": "^7.3.1",
     "@fortawesome/free-solid-svg-icons": "^7.3.1",
-    "alpinejs": "^3.15.12",
-    "astro": "^7.1.6",
-    "astro-icon": "^1.1.5"
+    "alpinejs": "^3.17.6",
+    "astro": "^7.4.14",
+    "astro-icon": "^1.2.0"
   },
   "scripts": {
     "dev": "astro dev",
@@ -21,6 +21,6 @@
   },
   "type": "module",
   "devDependencies": {
-    "pagefind": "^1.5.2"
+    "pagefind": "^1.6.0"
   }
 }
