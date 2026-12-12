@@ -958,6 +958,15 @@
       "title": "Preprints",
       "items": [
         {
+          "title": "The Economics and Epistemology of LLM Use in Software Development: A Decision-Theoretic Framework",
+          "venue": "ResearchGate",
+          "date": "2026",
+          "tags": ["preprint", "decision analysis", "artificial intelligence", "software quality", "technical debt"],
+          "links": [
+            {"label": "researchgate", "url": "https://www.researchgate.net/publication/419228456_The_Economics_and_Epistemology_of_LLM_Use_in_Software_Development_A_Decision-Theoretic_Framework"}
+          ]
+        },
+        {
           "title": "A Bayesian-Geometric Reading of Classical Model-Based Optimal Design",
           "venue": "arXiv",
           "date": "Nov 3, 2026",
