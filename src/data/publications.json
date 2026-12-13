@@ -963,7 +963,8 @@
           "date": "Dec 13, 2026",
           "tags": ["preprint", "decision analysis", "artificial intelligence", "software quality", "technical debt"],
           "links": [
-            {"label": "researchgate", "url": "https://www.researchgate.net/publication/419228456_The_Economics_and_Epistemology_of_LLM_Use_in_Software_Development_A_Decision-Theoretic_Framework"}
+            {"label": "researchgate", "url": "https://www.researchgate.net/publication/419228456_The_Economics_and_Epistemology_of_LLM_Use_in_Software_Development_A_Decision-Theoretic_Framework"},
+            {"label": "preprint", "url": "/pdfs/economics-epistemology-llm-use-2026.pdf"}
           ]
         },
         {
