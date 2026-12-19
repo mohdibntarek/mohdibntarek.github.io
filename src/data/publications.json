@@ -812,6 +812,33 @@
       "title": "Journals",
       "items": [
         {
+          "title": "Fitting Large Nonlinear Mixed Effects Models Using Variational Expectation Maximization",
+          "venue": "Quantitative Medicine",
+          "date": "Dec 19, 2026",
+          "tags": [
+            "journal",
+            "pharmacometrics",
+            "NLME",
+            "variational inference",
+            "optimization",
+            "DeepNLME"
+          ],
+          "links": [
+            {
+              "label": "journal",
+              "url": "https://doi.org/10.70534/qm-2026-0017"
+            },
+            {
+              "label": "arxiv",
+              "url": "https://arxiv.org/abs/2604.26160"
+            },
+            {
+              "label": "preprint",
+              "url": "/pdfs/vem-large-nlme-2026.pdf"
+            }
+          ]
+        },
+        {
           "title": "DeepNLME - Conditional Generative Scientific Machine Learning with Applications in Pharmacology",
           "venue": "Quantitative Medicine",
           "date": "Oct 1, 2026",
