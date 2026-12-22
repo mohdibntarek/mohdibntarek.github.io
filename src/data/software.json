@@ -831,6 +831,34 @@
           ]
         }
       ]
+    },
+    {
+      "title": "Web Tools",
+      "items": [
+        {
+          "title": "Tahrir: Local-first review and editing window for Quarto-generated books",
+          "venue": "GitHub",
+          "date": "",
+          "tags": [
+            "software",
+            "Quarto",
+            "TypeScript",
+            "web",
+            "review",
+            "editing"
+          ],
+          "links": [
+            {
+              "label": "software",
+              "url": "https://github.com/mohdibntarek/tahrir"
+            },
+            {
+              "label": "docs",
+              "url": "https://mohdibntarek.github.io/tahrir/"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
