@@ -5,6 +5,7 @@ import LeftSide from "../components/LeftSide.astro";
 import SearchBar from "../components/SearchBar.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import SocialLinks from "../components/SocialLinks.astro";
+import Sponsor from "../components/Sponsor.astro";
 import personalPhoto from "../assets/personal_photo.png";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { icon } from "@fortawesome/fontawesome-svg-core";
@@ -154,6 +155,21 @@ import "../styles/typography.css";
         </div>
         
         <SocialLinks variant="pills" />
+      </section>
+
+      <!-- Support Section -->
+      <section class="section section-support">
+        <div class="section-header">
+          <h2 class="section-title">Support</h2>
+          <p class="section-description">Enjoying my work? Consider sponsoring me on GitHub.</p>
+        </div>
+
+        <div class="sponsor-card-wrapper">
+          <Sponsor variant="card" />
+        </div>
+        <div class="sponsor-button-wrapper">
+          <Sponsor variant="button" />
+        </div>
       </section>
 
     </main>
@@ -485,6 +501,21 @@ import "../styles/typography.css";
   /* Search Section */
   .section-search {
     text-align: center;
+  }
+
+  /* Support Section */
+  .section-support {
+    text-align: center;
+  }
+
+  .sponsor-card-wrapper,
+  .sponsor-button-wrapper {
+    display: flex;
+    justify-content: center;
+  }
+
+  .sponsor-card-wrapper {
+    margin-bottom: 1.25rem;
   }
 
   .search-container {
