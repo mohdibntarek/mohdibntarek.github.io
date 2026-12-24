@@ -1,6 +1,7 @@
 ---
 const { frontmatter } = Astro.props;
 import LeftSide from "../components/LeftSide.astro";
+import Sponsor from "../components/Sponsor.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import { ClientRouter } from "astro:transitions";
 import "../styles/markdown.css";
@@ -53,7 +54,7 @@ import "../styles/typography.css";
         <LeftSide text_color_1="oklch(98% 0.025 145)" text_color_2="var(--color-text-light)" />
       </div>
       <div class="sidebar-footer">
-        <!-- ThemeToggle removed - now positioned fixed at bottom-right globally -->
+        <Sponsor variant="button" />
       </div>
     </aside>
     <!-- Global ThemeToggle - fixed position at bottom-right -->

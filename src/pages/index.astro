@@ -8,7 +8,7 @@ import SocialLinks from "../components/SocialLinks.astro";
 import personalPhoto from "../assets/personal_photo.png";
 import "@fortawesome/fontawesome-svg-core/styles.css";
 import { icon } from "@fortawesome/fontawesome-svg-core";
-import { faEnvelope, faCode, faLaptopCode, faBrain, faFlask, faTerminal, faLightbulb, faChalkboardTeacher } from "@fortawesome/free-solid-svg-icons";
+import { faEnvelope, faHeart, faCode, faLaptopCode, faBrain, faFlask, faTerminal, faLightbulb, faChalkboardTeacher } from "@fortawesome/free-solid-svg-icons";
 import { ClientRouter } from "astro:transitions";
 import "../styles/typography.css";
 ---
@@ -58,6 +58,15 @@ import "../styles/typography.css";
             <a href="mailto:mohdibntarek@gmail.com" class="btn btn-secondary">
               <Fragment set:html={icon(faEnvelope).html} />
               Get in Touch
+            </a>
+            <a
+              href="https://github.com/sponsors/mohdibntarek"
+              target="_blank"
+              rel="noopener"
+              class="btn btn-secondary btn-sponsor"
+            >
+              <Fragment set:html={icon(faHeart).html} />
+              Sponsor
             </a>
           </div>
         </div>
@@ -362,6 +371,14 @@ import "../styles/typography.css";
   .btn-secondary:hover {
     background: var(--color-bg-secondary, #f5f5f5);
     border-color: var(--color-primary, #4a6cf7);
+  }
+
+  .btn-sponsor {
+    opacity: 0.85;
+  }
+
+  .btn-sponsor:hover {
+    opacity: 1;
   }
 
   /* Hero Image */

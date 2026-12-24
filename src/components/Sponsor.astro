@@ -1,0 +1,38 @@
+---
+// GitHub Sponsors embed (button or card)
+interface Props {
+  variant?: "button" | "card";
+}
+
+const { variant = "button" } = Astro.props;
+---
+
+{variant === "card" ? (
+  <iframe
+    class="sponsor-frame sponsor-frame--card"
+    src="https://github.com/sponsors/mohdibntarek/card"
+    title="Sponsor mohdibntarek"
+    height="225"
+    width="600"
+    style="border: 0;"
+  ></iframe>
+) : (
+  <iframe
+    class="sponsor-frame sponsor-frame--button"
+    src="https://github.com/sponsors/mohdibntarek/button"
+    title="Sponsor mohdibntarek"
+    height="32"
+    width="114"
+    style="border: 0; border-radius: 6px;"
+  ></iframe>
+)}
+
+<style>
+  .sponsor-frame {
+    display: block;
+  }
+
+  .sponsor-frame--card {
+    max-width: 100%;
+  }
+</style>
