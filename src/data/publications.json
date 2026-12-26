@@ -982,6 +982,50 @@
       ]
     },
     {
+      "title": "Books",
+      "items": [
+        {
+          "title": "Topology Optimization with TopOpt.jl",
+          "venue": "Online book",
+          "date": "Dec 26, 2026",
+          "tags": [
+            "book",
+            "topology optimization",
+            "finite-element analysis",
+            "Julia",
+            "optimization",
+            "scientific computing"
+          ],
+          "links": [
+            {
+              "label": "book",
+              "url": "https://topopt.dev/dev/book/"
+            }
+          ]
+        },
+        {
+          "title": "Drug Development Lifecycle for Computational Scientists",
+          "venue": "Online book",
+          "date": "Dec 26, 2026",
+          "tags": [
+            "book",
+            "drug discovery",
+            "drug development",
+            "pharmacometrics",
+            "machine learning",
+            "ML",
+            "clinical trials"
+          ],
+          "links": [
+            {
+              "label": "book",
+              "url": "https://drugdesign.dev/"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "title": "Preprints",
       "items": [
         {
